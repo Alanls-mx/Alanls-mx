@@ -27,14 +27,10 @@ Plataforma que integra programação, ingressos, mapa de assentos, bilheteria, b
 | Projeto | O que desenvolvi |
 | --- | --- |
 | [LumixEngine](PORTFOLIO.md#lumixengine) | Site institucional, portfólio e API de contato. |
-| [Casa da Mãe Tiana](PORTFOLIO.md#casa-da-mãe-tiana) | Demonstração independente de uma plataforma cultural com agenda, conteúdo editorial e painel. |
-| [StarfinPlugins](PORTFOLIO.md#starfinplugins) | Loja, licenciamento, autenticação, moderação, bot de Discord e sistemas de minijogos para Minecraft Java. |
 | [SkyWars: The End](PORTFOLIO.md#skywars-the-end) | Mapa original para 12 jogadores, com geração reproduzível e prévia isométrica. |
 | [Porto / Victory Native](PORTFOLIO.md#porto--victory-native) | Colaboração técnica em medições de desempenho gráfico e memória. |
 
 <p>
-  <a href="PORTFOLIO.md#casa-da-mãe-tiana"><img src="assets/casa-da-mae-tiana.png" width="228" alt="Site de demonstração da Casa da Mãe Tiana"></a>
-  <a href="PORTFOLIO.md#starfinplugins"><img src="assets/starfinlogin-cover.png" width="228" alt="Arte de apresentação do StarfinLogin"></a>
   <a href="PORTFOLIO.md#skywars-the-end"><img src="assets/skywars-the-end.png" width="228" alt="Vista isométrica das ilhas do mapa SkyWars"></a>
 </p>
 

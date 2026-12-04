@@ -34,35 +34,6 @@
 
 ![Página inicial da LumixEngine](assets/lumixengine.jpg)
 
-## Casa da Mãe Tiana
-
-**Demonstração independente de plataforma cultural.** Site responsivo, agenda e páginas editoriais de eventos, catálogo e painel administrativo. Os eventos e valores da demonstração são fictícios. O projeto não possui vínculo oficial com a casa nem emite ingressos válidos.
-
-**Tecnologia:** Next.js, TypeScript, Fastify, Drizzle e PostgreSQL.
-
-![Página inicial da demonstração Casa da Mãe Tiana](assets/casa-da-mae-tiana.png)
-
-## StarfinPlugins
-
-**Ecossistema de plugins para servidores Minecraft Java.** A loja Web reúne catálogo, contas e gerenciamento de licenças. Os plugins e serviços abaixo atendem partes diferentes da operação de uma rede de servidores.
-
-| Projeto | Função |
-| --- | --- |
-| **StarfinWeb** | Loja e painel para produtos, licenças e servidores. |
-| **StarfinCore** | Ativação, licenciamento e bibliotecas compartilhadas para plugins. |
-| **StarfinLogin** | Autenticação para servidores Spigot. As integrações de rede são experimentais. |
-| **StarfinBans** | Moderação, punições e histórico para Spigot e BungeeCord. |
-| **StarfinSocial** | Amizades, grupos, presença e chat na rede. |
-| **StarfinMinigames** | Filas, matchmaking, reservas de arena e entrada nas partidas. |
-| **StarfinBedWars** | Motor de partidas, configuração de arenas, loja, geradores e melhorias de equipe. |
-| **StarfinDiscord / Stella** | Tickets, moderação, regras, sorteios e vínculo de conta com a loja. |
-
-**Tecnologia:** Java, Maven, Spigot, BungeeCord, TypeScript, Node.js e bancos SQL.
-
-![Arte de produto do StarfinLogin](assets/starfinlogin-cover.png)
-
-[Ver a arte do StarfinBans](assets/starfinbans-cover.png)
-
 ## SkyWars: The End
 
 **Mapa original para 12 jogadores em Minecraft Java 1.8.8.** O cenário tem ilhas iniciais, quatro ilhas intermediárias e uma ilha central. O projeto local inclui scripts Python de geração e verificação, uma prévia dos blocos, o mundo e um esquema para editores legados.
